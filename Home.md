@@ -12,7 +12,7 @@
 Данное приложение разработано в среде Visual Studio 2019 на языке C# с использованием стандартных библиотек и базы данных PostgreSQL.
 
 # Список участников проекта
+* [Biography Egor Koshkin](https://github.com/pi19v-group-dynamics/ServiceCenterAccounting/wiki/Biography-Egor-Koshkin(eggorla89))
+* [Biography Alexandr Nanava](https://github.com/pi19v-group-dynamics/ServiceCenterAccounting/wiki/Biography-Alexandr-Nanava(Mordereded))
 * 
-* 
-* 
-* 
+* [Biography Roman Beloshitskiy](https://github.com/pi19v-group-dynamics/ServiceCenterAccounting/wiki/Biography-Roman-Beloshitskiy(LolkaOpka))
