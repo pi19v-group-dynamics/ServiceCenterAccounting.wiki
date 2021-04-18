@@ -14,5 +14,5 @@
 # Список участников проекта
 * [Biography Egor Koshkin](https://github.com/pi19v-group-dynamics/ServiceCenterAccounting/wiki/Biography-Egor-Koshkin(eggorla89))
 * [Biography Alexandr Nanava](https://github.com/pi19v-group-dynamics/ServiceCenterAccounting/wiki/Biography-Alexandr-Nanava(Mordereded))
-* 
+* [Biography Alexandr Kovalenko](https://github.com/pi19v-group-dynamics/ServiceCenterAccounting/wiki/Biography-Alexandr-Kovalenko(chrom-ist))
 * [Biography Roman Beloshitskiy](https://github.com/pi19v-group-dynamics/ServiceCenterAccounting/wiki/Biography-Roman-Beloshitskiy(LolkaOpka))
